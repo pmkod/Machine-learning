@@ -38,37 +38,105 @@
 
 2.9. Git et GitHub
 
-### Chapitre 3 : Programmation Python
+### Chapitre 3 : Apprentissage de Python (de zéro à la maîtrise)
 
-3.1. Syntaxe et fondamentaux de Python
+#### 3A — Premiers pas en programmation et découverte de Python
 
-3.2. Variables et types de données
+3.1. Qu'est-ce que programmer ? Algorithme, code source et interpréteur Python
 
-3.3. Opérateurs et expressions
+3.2. Exécuter son premier programme Python (mode interactif, script `.py` et notebook)
 
-3.4. Structures conditionnelles
+3.3. Afficher des résultats (`print`), lire une saisie utilisateur (`input`) et commenter son code
 
-3.5. Boucles et itérations
+3.4. Variables et affectation : stocker et réutiliser des données en mémoire
 
-3.6. Fonctions et portée des variables
+3.5. Types de données fondamentaux (`int`, `float`, `str`, `bool`, `None`) et conversions de types
 
-3.7. Listes, tuples, dictionnaires et ensembles
+3.6. Opérateurs arithmétiques, de comparaison et logiques (`and`, `or`, `not`)
 
-3.8. Compréhensions et générateurs
+3.7. Manipulation des chaînes de caractères (indexation, slicing, méthodes courantes et f-strings)
 
-3.9. Gestion des fichiers
+3.8. Lire et comprendre un message d'erreur (traceback) et premières techniques de débogage
 
-3.10. Gestion des exceptions
+#### 3B — Contrôler le déroulement d'un programme
 
-3.11. Programmation orientée objet
+3.9. Indentation, blocs de code et structures conditionnelles (`if`, `elif`, `else`)
 
-3.12. Modules, packages et bibliothèques
+3.10. Conditions imbriquées, opérateur ternaire et `match`/`case`
 
-3.13. Typage, documentation et bonnes pratiques
+3.11. Boucles `while` : répéter tant qu'une condition est vraie
 
-3.14. Programmation asynchrone et parallélisme
+3.12. Boucles `for` et fonction `range()` : parcourir des séquences
 
-3.15. Projets pratiques Python
+3.13. Contrôle de boucles (`break`, `continue`, `else`) et boucles imbriquées
+
+#### 3C — Structures de données intégrées
+
+3.14. Les listes : création, indexation, slicing et méthodes essentielles
+
+3.15. Mutabilité, références en mémoire et copie (copie superficielle vs copie profonde)
+
+3.16. Les tuples et le déballage (*unpacking*)
+
+3.17. Les dictionnaires : clés, valeurs, parcours et cas d'usage
+
+3.18. Les ensembles (`set`) et opérations ensemblistes (union, intersection, différence)
+
+3.19. Choisir la bonne structure de données selon le problème
+
+#### 3D — Fonctions et organisation du code
+
+3.20. Créer et appeler des fonctions : paramètres, arguments et valeur de retour (`return` vs `print`)
+
+3.21. Arguments avancés : valeurs par défaut, arguments nommés, `*args` et `**kwargs`
+
+3.22. Portée des variables (règle LEGB) et fonctions anonymes (`lambda`)
+
+3.23. Modules et packages : organiser son code sur plusieurs fichiers et `if __name__ == "__main__"`
+
+3.24. Tour d'horizon de la bibliothèque standard utile (`math`, `random`, `datetime`, `collections`, `itertools`)
+
+#### 3E — Fichiers, formats de données et gestion des erreurs
+
+3.25. Chemins et système de fichiers avec `pathlib`
+
+3.26. Lire et écrire des fichiers texte avec le gestionnaire de contexte (`with`)
+
+3.27. Manipuler les formats de données courants en Python pur (`CSV` et `JSON`)
+
+3.28. Gestion des exceptions (`try`, `except`, `else`, `finally`) et levée d'erreurs (`raise`)
+
+#### 3F — Programmation orientée objet (POO)
+
+3.29. Introduction à la POO : intuition, classes, objets, attributs et méthodes (`__init__`, `self`)
+
+3.30. Encapsulation, conventions de visibilité et décorateur `@property`
+
+3.31. Héritage, composition et polymorphisme
+
+3.32. Méthodes spéciales (*dunder methods* : `__str__`, `__repr__`, `__len__`, `__eq__`) et `dataclasses`
+
+#### 3G — Python idiomatique, qualité de code et notions avancées
+
+3.33. Outils d'itération essentiels (`enumerate`, `zip`, `sorted`, `any`, `all`, `map`, `filter`)
+
+3.34. Compréhensions de listes, dictionnaires et ensembles
+
+3.35. Itérateurs, générateurs (`yield`) et gestion de la mémoire sur de gros volumes
+
+3.36. Décorateurs et gestionnaires de contexte personnalisés
+
+3.37. Bonnes pratiques, style PEP 8, docstrings et annotations de types (*type hints*)
+
+3.38. Débogage avancé (débogueur VS Code) et premiers tests unitaires (`assert` et bases de `pytest`)
+
+3.39. Introduction à la programmation asynchrone (`asyncio`) et au parallélisme (`threading`, `multiprocessing`)
+
+#### 3H — Projets pratiques progressifs en Python
+
+3.40. Mini-projets débutants (calculatrice interactive, jeu du nombre mystère, gestionnaire de tâches en console)
+
+3.41. Projets intermédiaires (analyseur de fichiers CSV/JSON, carnet de contacts en POO, script d'automatisation)
 
 ### Chapitre 4 : Algorithmique et structures de données
 

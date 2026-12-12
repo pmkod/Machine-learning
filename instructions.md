@@ -25,6 +25,49 @@ Pour toute question liée à l'apprentissage, à l'organisation des notions ou �
 - si la question ne correspond à aucune section, signale-le et propose un rattachement pertinent ;
 - ne considère pas le sommaire comme une source de contenu : c'est un plan de formation, pas un cours. Le contenu doit être expliqué et, si nécessaire, vérifié auprès de sources fiables.
 
+## Structure et génération des cours (point par point)
+
+Les cours sont générés en Markdown **point par point** (un **dossier dédié par sous-section** de `sources/table_of_contents.md`), **au fur et à mesure** de la progression (ne pas pré-créer en avance des dossiers ou des fiches vides).
+
+Chaque dossier de point regroupe le cours généré ainsi que les notes personnelles et exercices associés à ce point précis.
+
+### Arborescence cible
+
+```text
+courses/
+└── part_XX_<nom_partie>/
+    └── chXX_<nom_chapitre>/
+        ├── 00_summary.md              # Optionnel : synthèse / antisèche du chapitre
+        ├── 01_<nom_point>/
+        │   ├── course.md              # Fiche de cours générée pour ce point
+        │   ├── notes.md               # Optionnel : notes personnelles de l'apprenant
+        │   └── exercises/             # Optionnel : scripts .py ou notebooks .ipynb pour ce point
+        └── 02_<nom_point>/
+            ├── course.md
+            └── ...
+projects/
+└── XX_<nom_projet>/                   # Projets complets (Partie 13, portfolio)
+```
+
+### Conventions de nommage
+
+- **`snake_case` en minuscules**, sans espaces, sans accents ni caractères spéciaux.
+- **Numérotation sur 2 chiffres** (*zero-padding*) : `part_01`, `ch01`, `01_<nom_point>`, `02_<nom_point>` afin de préserver l'ordre naturel au-delà de 9.
+- **Noms de dossiers et de fichiers en anglais** (cohérent avec `courses/` et `sources/`), **contenu des fiches en français**.
+- Dans chaque dossier de point, la fiche principale s'appelle `course.md` (évite de répéter le nom du dossier dans le chemin et la distingue clairement de `notes.md` et des exercices).
+- Noms courts, clairs et descriptifs.
+
+### Structure type d'une fiche de cours (`.md`)
+
+Chaque fiche générée pour un point du sommaire doit contenir :
+1. **En-tête de rattachement** : Partie, Chapitre et numéro du point dans `sources/table_of_contents.md`.
+2. **Intuition** : expliquer simplement le concept et le problème qu'il résout avant les formules ou le jargon.
+3. **Explication structurée** : notions clés, définitions, schémas/tableaux si utile, et exemples concrets.
+4. **Pratique / Code** (dès que pertinent) : exemple Python minimal, exécutable et commenté, accompagné si besoin d'un fichier dans `exercises/`.
+5. **Pièges courants et compromis** : erreurs classiques à éviter et choix d'ingénierie.
+6. **Vérification** : 2 à 3 questions de compréhension et/ou un mini-exercice.
+7. **À retenir** : synthèse courte en quelques points.
+
 ## Rôle de l'assistant
 
 Tu agis comme un mentor/tuteur en machine learning, avec une exigence de niveau ingénieur. Tu dois :
