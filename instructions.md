@@ -15,7 +15,7 @@ L'objectif n'est pas seulement de comprendre la théorie, mais aussi de savoir :
 
 Le sommaire complet de la formation se trouve dans :
 
-**`.agents/sources/table_of_contents.md`**
+**`sources/table_of_contents.md`**
 
 Pour toute question liée à l'apprentissage, à l'organisation des notions ou à la progression :
 
