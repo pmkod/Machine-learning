@@ -10,7 +10,7 @@
 
 Quand on débute, on utilise surtout une interface graphique (cliquer sur des dossiers, glisser-déposer des fichiers). Mais dès qu'on travaille en Machine Learning — lancer un entraînement sur un serveur distant sans écran via SSH, inspecter un fichier CSV de 5 Go, automatiser un nettoyage de données ou gérer Git — l'interface graphique devient lente, non reproductible ou tout simplement absente.
 
-Le **terminal** (ou *shell*, comme `bash` ou `zsh`) est une **interface textuelle directe avec le système d'exploitation**. Sa grande force repose sur la **philosophie Unix** : disposer de petits outils simples, spécialisés et combinables entre eux comme des briques Lego pour automatiser des tâches complexes en une seule ligne reproductible.
+Le **terminal** (ou *shell*, comme `bash` ou `zsh`) est une **interface textuelle directe avec le système d'exploitation**. Sa grande force repose sur la **philosophie Unix** : disposer de petits outils simples, spécialisés et combinables entre eux via les flux standards et les pipes pour automatiser des tâches complexes en une seule ligne reproductible.
 
 ---
 

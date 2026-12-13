@@ -12,7 +12,7 @@ Quand un projet grandit, plusieurs classes se ressemblent ou doivent collaborer.
 
 Trois questions d'architecture se posent immédiatement :
 1. **Comment partager un contrat commun ou du code commun entre plusieurs variantes d'une même famille ?** → C'est l'**héritage** (*est-un* / *is-a*).
-2. **Comment assembler plusieurs briques indépendantes pour construire un objet plus complexe (un pipeline, un modèle avec un optimiseur) ?** → C'est la **composition** (*a-un* / *has-a*).
+2. **Comment assembler plusieurs composants indépendants pour construire un objet plus complexe (un pipeline, un modèle avec un optimiseur) ?** → C'est la **composition** (*a-un* / *has-a*).
 3. **Comment écrire du code qui pilote toutes ces étapes de façon uniforme sans enchaîner des `if isinstance(step, ...)` ?** → C'est le **polymorphisme**.
 
 Comprendre quand choisir la **composition** plutôt que l'**héritage** est l'un des marqueurs clés d'un bon ingénieur logiciel et ML.
@@ -59,7 +59,7 @@ Le **polymorphisme** signifie qu'un même appel (`step.transform(data)`) peut d�
 
 En Python, le polymorphisme fonctionne de deux manières complémentaires :
 1. **Par héritage** : `MeanImputer` et `MinMaxScaler` héritent tous deux de `BaseTransform`.
-2. **Par *duck typing*** (« si ça marche comme un canard et que ça cancane comme un canard, c'est un canard ») : dans l'exemple ci-dessous, `ClipOutliers` **n'hérite pas** de `BaseTransform`, mais comme il possède `fit()` et `transform()`, `PreprocessingPipeline` l'accepte sans aucune modification. (Pour le typage statique moderne, on peut formaliser ce contrat avec `typing.Protocol`.)
+2. **Par *duck typing*** (typage structurel implicite : un objet est compatible dès qu'il expose les méthodes et attributs attendus, indépendamment de sa hiérarchie de classes) : dans l'exemple ci-dessous, `ClipOutliers` **n'hérite pas** de `BaseTransform`, mais comme il possède `fit()` et `transform()`, `PreprocessingPipeline` l'accepte sans aucune modification. (Pour le typage statique moderne, on peut formaliser ce contrat avec `typing.Protocol`.)
 
 ---
 

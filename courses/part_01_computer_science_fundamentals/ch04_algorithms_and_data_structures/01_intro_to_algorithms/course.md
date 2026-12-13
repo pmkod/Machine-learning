@@ -8,10 +8,10 @@
 
 ## 1. Intuition
 
-Imaginez que vous cherchiez un nom précis dans un annuaire papier de 50 000 personnes classées par ordre alphabétique.
+Supposons que vous cherchiez un identifiant précis dans un tableau trié de 50 000 identifiants utilisateurs stockés en mémoire.
 
-- **Stratégie A** : partir de la première page et lire chaque nom un par un jusqu'à trouver le bon. Si le nom commence par « Z », vous aurez parcouru tout le livre.
-- **Stratégie B** : ouvrir l'annuaire au milieu. Si le nom cherché vient après dans l'alphabet, vous ignorez toute la première moitié et recommencez sur la seconde. En 16 ouvertures maximum, vous avez trouvé le nom (ou prouvé qu'il n'y est pas).
+- **Stratégie A (recherche linéaire)** : parcourir le tableau séquentiellement à partir de l'indice `0`, élément par élément, jusqu'à trouver la valeur cible. Si l'identifiant se trouve en fin de tableau ou est absent, le programme effectue 50 000 comparaisons.
+- **Stratégie B (recherche dichotomique)** : lire l'élément situé au milieu du tableau. Si la cible est supérieure, la première moitié des indices est écartée et l'opération est répétée sur la seconde moitié. En 16 comparaisons maximum ($\lceil \log_2(50\,000) \rceil$), l'identifiant est localisé ou son absence est prouvée.
 
 Ces deux stratégies résolvent exactement le même problème, mais pas du tout à la même vitesse. Un **algorithme**, c'est précisément cette **procédure étape par étape, claire et finie**, qui transforme une **entrée** (des données) en une **sortie** (un résultat).
 

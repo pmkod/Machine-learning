@@ -8,9 +8,9 @@
 
 ## 1. Intuition
 
-Trier, c'est remettre de l'ordre dans une collection selon un critère donné (ordre numérique, alphabétique, chronologique ou par score de probabilité). Si tu tries une main de cartes au fur et à mesure que tu les pioches, tu fais intuitivement un **tri par insertion** ; si tu divises un gros paquet de copies entre deux collègues qui trient chacun leur moitié avant de fusionner les deux piles, tu fais un **tri fusion**.
+Trier consiste à réordonner une séquence de données selon une clé de comparaison (ordre numérique, lexicographique, chronologique ou par score de probabilité). Selon la stratégie retenue, le fonctionnement en mémoire diffère fortement : le **tri par insertion** construit progressivement un préfixe trié en insérant chaque nouvel élément à sa position exacte, tandis que le **tri fusion** découpe récursivement le tableau en deux sous-tableaux jusqu'à obtenir des sous-séquences de taille 1, puis les fusionne en ordre croissant.
 
-En ingénierie logicielle et en Machine Learning, le tri est rarement une fin en soi : c'est une **brique fondamentale** qui rend rapides de nombreuses autres opérations — recherche binaire, calcul de médiane et de quantiles, dédoublonnage, classement des prédictions pour la courbe ROC-AUC ou sélection des *Top-k* recommandations.
+En ingénierie logicielle et en Machine Learning, le tri est rarement une fin en soi : c'est une **opération fondamentale** qui rend rapides de nombreuses autres opérations — recherche binaire, calcul de médiane et de quantiles, dédoublonnage, classement des prédictions pour la courbe ROC-AUC ou sélection des *Top-k* recommandations.
 
 ---
 

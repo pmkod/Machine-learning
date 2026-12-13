@@ -8,9 +8,9 @@
 
 ## 1. Intuition
 
-Lire un cours sur les boucles, les conditions, les fonctions et les exceptions donne l'illusion de maîtriser Python. Le vrai passage à la pratique arrive lorsqu'on assemble toutes ces briques dans un programme complet, même modeste, qui doit **dialoguer avec un utilisateur, gérer des erreurs de saisie et maintenir un état cohérent**.
+Lire un cours sur les boucles, les conditions, les fonctions et les exceptions donne l'illusion de maîtriser Python. Le vrai passage à la pratique arrive lorsqu'on assemble toutes ces notions dans un programme complet, même modeste, qui doit **dialoguer avec un utilisateur, gérer des erreurs de saisie et maintenir un état cohérent**.
 
-Ces trois mini-projets progressifs sont conçus comme un tremplin vers le génie logiciel :
+Ces trois mini-projets progressifs sont conçus comme une introduction pratique au génie logiciel :
 1. **Calculatrice interactive** : valider une entrée, router vers une opération et gérer les erreurs (`ZeroDivisionError`, `ValueError`).
 2. **Jeu du nombre mystère** : combiner boucle `while`, conditions, suivi de l'historique et stratégie algorithmique (recherche dichotomique).
 3. **Gestionnaire de tâches en console** : modéliser des données structurées (`dataclass`), gérer un état mutable (ajouter, marquer terminé, filtrer) et séparer la logique métier de l'affichage.

@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-Ouvrir un fichier sur un ordinateur revient à emprunter une ressource gérée par le système d'exploitation (un **descripteur de fichier**). Tant que votre programme garde le fichier ouvert, le système maintient un verrou ou un tampon en mémoire (*buffer*) ; si vous oubliez de le fermer — ou si une erreur interrompt le programme avant la ligne `close()` — des données écrites peuvent rester bloquées dans le tampon et être perdues, ou le système peut finir par refuser d'ouvrir de nouveaux fichiers (*Too many open files*).
+Ouvrir un fichier sur un ordinateur consiste à acquérir une ressource gérée par le système d'exploitation (un **descripteur de fichier**). Tant que votre programme garde le fichier ouvert, le système maintient un verrou ou un tampon en mémoire (*buffer*) ; si vous oubliez de le fermer — ou si une erreur interrompt le programme avant la ligne `close()` — des données écrites peuvent rester bloquées dans le tampon et être perdues, ou le système peut finir par refuser d'ouvrir de nouveaux fichiers (*Too many open files*).
 
 Le **gestionnaire de contexte (`with`)** agit comme une garantie automatique : dès que l'exécution quitte le bloc `with` (normalement ou à cause d'une exception), Python ferme le fichier proprement pour vous. En ingénierie, ouvrir un fichier sans `with` est considéré comme un défaut de code.
 
@@ -24,7 +24,7 @@ with open(chemin, mode="r", encoding="utf-8") as f:
 # Ici, f.closed vaut toujours True
 ```
 
-Sous le capot (PEP 343), `with` repose sur deux méthodes spéciales de l'objet fichier :
+En interne (PEP 343), `with` repose sur deux méthodes spéciales de l'objet fichier :
 1. `__enter__()` : appelée à l'entrée du bloc, renvoie l'objet fichier lié à la variable après `as`.
 2. `__exit__()` : appelée **systématiquement** à la sortie du bloc, même si une exception est levée, pour vider les tampons (*flush*) et fermer le fichier (`f.close()`).
 

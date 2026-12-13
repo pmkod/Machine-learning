@@ -8,12 +8,12 @@
 
 ## 1. Intuition
 
-Imaginez un chef cuisinier seul dans sa cuisine qui doit faire bouillir de l'eau (10 minutes d'attente) et couper des légumes (5 minutes de travail actif) :
-- **Exécution séquentielle** : il regarde la casserole pendant 10 minutes sans rien faire, puis coupe les légumes pendant 5 minutes. Total : 15 minutes.
-- **Concurrence (`asyncio` ou `threading`)** : il met l'eau à chauffer et, *pendant que l'eau chauffe*, il coupe les légumes. Il reste un seul cuisinier, mais il ne gaspille plus son temps d'attente. Total : 10 minutes.
-- **Parallélisme (`multiprocessing`)** : s'il faut couper 100 kg de légumes (travail intensif, sans temps mort), un seul cuisinier ne suffit plus : il faut embaucher **plusieurs cuisiniers** travaillant simultanément sur plusieurs planches.
+Dans un programme informatique ou un pipeline de Machine Learning, le temps d'exécution se répartit entre deux types de goulots d'étranglement : les **tâches limitées par les entrées/sorties (*I/O-bound*)**, où le processeur attend une ressource externe (requête HTTP vers une API d'inférence, téléchargement d'images, lecture disque), et les **tâches limitées par le processeur (*CPU-bound*)**, où le CPU effectue des calculs intensifs en continu (prétraitement de millions de lignes, entraînement d'arbres de décision).
 
-En informatique et en Machine Learning, c'est exactement la même distinction entre **tâches limitées par les entrées/sorties (*I/O-bound*)** (télécharger des images, interroger une API de modèle, lire des fichiers) et **tâches limitées par le processeur (*CPU-bound*)** (prétraiter des millions de lignes, entraîner des arbres de décision en parallèle).
+Selon la nature du travail, trois modes d'exécution existent :
+- **Exécution séquentielle** : les tâches s'enchaînent une par une ; pendant chaque attente réseau ou disque, le programme reste inactif.
+- **Concurrence (`asyncio` ou `threading`)** : un même processus alterne entre plusieurs tâches afin d'exploiter les temps d'attente I/O d'une tâche pour faire avancer les autres.
+- **Parallélisme (`multiprocessing`)** : plusieurs processus distincts s'exécutent simultanément sur plusieurs cœurs CPU pour accélérer les calculs intensifs sans temps mort.
 
 ---
 

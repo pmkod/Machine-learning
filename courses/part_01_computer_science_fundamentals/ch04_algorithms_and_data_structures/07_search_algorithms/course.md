@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-Imagine que tu cherches le mot « régression » dans un dictionnaire papier de 50 000 entrées. Si tu lis chaque page depuis la première (`A`), tu risques de parcourir des dizaines de milliers de mots : c'est la **recherche linéaire**. En pratique, tu ouvres le dictionnaire au milieu, tu vois « M », tu élimines d'un coup toute la première moitié, puis tu recommences sur la moitié restante : c'est la **recherche binaire** (ou dichotomique).
+Supposons que l'on recherche un identifiant ou un horodatage précis dans un tableau trié de 50 000 éléments. Parcourir les éléments un par un depuis l'index `0` jusqu'à trouver la cible oblige à effectuer jusqu'à 50 000 comparaisons : c'est la **recherche linéaire**. En exploitant le fait que le tableau est trié, on compare directement la cible à l'élément situé à l'index médian : selon que la cible est plus petite ou plus grande, on élimine d'un seul coup la moitié de l'intervalle, puis on répète l'opération sur la moitié restante : c'est la **recherche binaire** (ou dichotomique), qui trouve la réponse en au plus 16 comparaisons.
 
 En informatique et en Machine Learning, **chercher** est l'une des opérations les plus fréquentes : retrouver un identifiant dans un jeu de données, localiser un seuil de décision optimal, explorer les étapes d'un graphe de pipeline ou retrouver les voisins les plus proches d'un point. Le choix de l'algorithme de recherche dépend directement de la **structure des données** (triées, hachées ou reliées en graphe) et change l'ordre de grandeur du temps d'exécution : passer de `O(n)` à `O(log n)` ou `O(1)` divise souvent le temps de calcul par plusieurs milliers.
 
@@ -43,7 +43,7 @@ Tableau trié : [10, 20, 30, 40, 50, 60, 70]   Cible = 60
 ```
 
 - Pour `n = 1 000 000`, `log2(1 000 000) ≈ 20` comparaisons suffisent au maximum.
-- **Généralisation puissante (recherche binaire sur une condition monotone)** : dès qu'une fonction passe une seule fois de `False` à `True` (ex. « la précision au seuil `t` est-elle >= 0,90 ? »), on peut trouver le **premier** ou le **dernier** point valide en `O(log n)`. En Python, le module standard `bisect` (`bisect_left`, `bisect_right`) fournit cette brique directement en C.
+- **Généralisation puissante (recherche binaire sur une condition monotone)** : dès qu'une fonction passe une seule fois de `False` à `True` (ex. « la précision au seuil `t` est-elle >= 0,90 ? »), on peut trouver le **premier** ou le **dernier** point valide en `O(log n)`. En Python, le module standard `bisect` (`bisect_left`, `bisect_right`) fournit cette implémentation directement en C.
 
 ### 3. Recherche dans les graphes : BFS vs DFS
 

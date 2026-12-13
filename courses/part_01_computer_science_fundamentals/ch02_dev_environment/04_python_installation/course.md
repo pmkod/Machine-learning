@@ -151,7 +151,7 @@ Modifie [`exercises/check_python_env.py`](exercises/check_python_env.py) pour :
 - N'installez **jamais** vos dépendances de projet dans le Python global du système : créez **un environnement virtuel par projet** (`python3 -m venv .venv`).
 - Utilisez **`python3 -m pip`** pour garantir la cohérence entre l'interpréteur qui installe et celui qui exécute.
 - En cas de `ModuleNotFoundError`, le premier réflexe consiste à vérifier `sys.executable` et l'activation du `venv`.
-- Versionnez la **recette** (`requirements.txt` ou `pyproject.toml`), jamais le dossier `.venv/` lui-même.
+- Versionnez la **spécification des dépendances** (`requirements.txt` ou `pyproject.toml`), jamais le dossier `.venv/` lui-même.
 - La reproductibilité d'un projet ML commence dès la maîtrise exacte de la version de Python et de ses bibliothèques.
 
 ---

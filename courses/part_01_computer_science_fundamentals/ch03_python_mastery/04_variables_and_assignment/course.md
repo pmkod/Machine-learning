@@ -14,7 +14,7 @@ Imaginez que vous entraînez un modèle avec un taux d'apprentissage (*learning 
 
 Une **variable** résout ce problème : c'est un **nom** donné à une valeur stockée en mémoire (RAM) afin de la réutiliser, la mettre à jour et rendre le programme lisible.
 
-En Python, le meilleur modèle mental n'est pas celui d'une « boîte contenant une valeur », mais celui d'une **étiquette collée sur un objet en mémoire**. Comprendre cette image dès maintenant vous évitera bien des surprises plus tard avec les listes et les tableaux NumPy.
+En Python, une variable ne contient pas directement la valeur : c'est un **nom lié par référence à un objet alloué en mémoire**. Comprendre ce mécanisme de référence dès maintenant vous évitera des erreurs fréquentes avec les objets mutables comme les listes et les tableaux NumPy.
 
 ---
 
@@ -54,7 +54,7 @@ best_score     ──┐
 current_score  ──┘
 ```
 
-Si vous réaffectez ensuite `current_score = 0.94`, vous déplacez simplement l'étiquette `current_score` vers un nouvel objet, **sans toucher** à `best_score` :
+Si vous réaffectez ensuite `current_score = 0.94`, le nom `current_score` référence simplement un nouvel objet `float`, **sans modifier** l'objet référencé par `best_score` :
 
 ```text
 best_score     ────▶ [ objet float : 0.91 ]
@@ -193,7 +193,7 @@ Même objet après réaffectation ? False
 ### Questions de compréhension
 
 1. Quelle est la différence entre `x = 10` et `x == 10` en Python ?
-2. Après les instructions `a = 5`, `b = a`, `a = 8`, quelle est la valeur de `b` ? Explique pourquoi à l'aide du modèle « étiquette / objet en mémoire ».
+2. Après les instructions `a = 5`, `b = a`, `a = 8`, quelle est la valeur de `b` ? Explique pourquoi à l'aide du modèle de références entre noms et objets en mémoire.
 3. Parmi les noms de variables suivants, lesquels sont **invalides** en Python et lesquels sont **valides mais déconseillés** selon la PEP 8 : `2nd_epoch`, `learningRate`, `batch_size`, `for`, `list` ?
 
 ### Mini-exercice pratique
@@ -208,7 +208,7 @@ Modifie [`exercises/variables_memory.py`](exercises/variables_memory.py) (ou cr�
 ## 6. À retenir
 
 - Une **variable** associe un nom lisible à un objet stocké en mémoire pour éviter les « nombres magiques » et faciliter la maintenance.
-- En Python, une variable est une **référence (étiquette)** vers un objet : l'affectation `=` évalue d'abord la droite, puis relie le nom de gauche au résultat.
+- En Python, une variable est une **référence** vers un objet en mémoire : l'affectation `=` évalue d'abord la droite, puis lie le nom de gauche à l'objet obtenu.
 - Python utilise un **typage dynamique** : c'est l'objet en mémoire qui porte le type, pas le nom de la variable.
 - Respecter la **PEP 8** : `snake_case` pour les variables, `UPPER_SNAKE_CASE` pour les constantes, et ne jamais écraser les noms intégrés (`list`, `sum`, `str`, `id`, etc.).
 - L'affectation multiple (`a, b = b, a`) permet d'échanger deux variables proprement en une seule ligne.

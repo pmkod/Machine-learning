@@ -26,7 +26,7 @@ Les bons ingénieurs ne devinent pas : ils suivent une **méthode systématique*
 5. **Implémenter proprement** : noms explicites, annotations de types, invariants clairs, gestion des entrées invalides.
 6. **Vérifier et tester** : tester les cas limites à la main et comparer la version optimisée contre la force brute sur des entrées variées (*differential testing*).
 
-### Boîte à outils des patterns essentiels
+### Ensemble des patterns essentiels
 
 | Pattern | Indice dans le problème | Complexité typique | Application Data / ML |
 | :--- | :--- | :--- | :--- |
@@ -115,7 +115,7 @@ Tests des cas limites : OK
 ### Questions de compréhension
 
 1. Pourquoi est-il souvent utile de commencer par concevoir une solution **force brute**, même si l'on sait qu'elle est trop lente pour les données finales ?
-2. Tu reçois un tableau de `n = 200 000` mesures et on te demande `100 000` fois la somme des valeurs entre un indice `left` et un indice `right`. Quel pattern de la boîte à outils choisis-tu et quelle est sa complexité totale ?
+2. Tu reçois un tableau de `n = 200 000` mesures et on te demande `100 000` fois la somme des valeurs entre un indice `left` et un indice `right`. Quel pattern de l'ensemble présenté choisis-tu et quelle est sa complexité totale ?
 3. Comment décides-tu entre utiliser une **table de hachage** (`O(n)` temps, `O(n)` espace) et un **tri + deux pointeurs** (`O(n log n)` temps, `O(1)` espace auxiliaire) pour chercher une paire ?
 
 ### Mini-exercice pratique

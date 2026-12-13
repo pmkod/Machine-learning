@@ -10,7 +10,7 @@
 
 Imagine que tu écrives un script d'évaluation de modèle de Machine Learning et que tu doives calculer l'accuracy sur le jeu d'entraînement, puis sur le jeu de validation, puis sur le jeu de test. Sans fonctions, tu copierais-collerais la même boucle `for` trois fois. Le jour où tu corriges un bug ou ajoutes une vérification, tu dois penser à modifier les trois endroits — et tu finiras inévitablement par en oublier un.
 
-Une **fonction** est une « brique réutilisable » à laquelle on donne un nom clair, des **entrées** (les données à traiter) et une **sortie** (le résultat produit). Elle applique le principe **DRY** (*Don't Repeat Yourself*) : on écrit la logique une seule fois, on la teste une fois, et on l'appelle autant de fois que nécessaire.
+Une **fonction** est un bloc de code nommé et réutilisable qui accepte des **entrées** (les données à traiter) et produit une **sortie** (le résultat calculé). Elle applique le principe **DRY** (*Don't Repeat Yourself*) : on écrit la logique une seule fois, on la teste une fois, et on l'appelle autant de fois que nécessaire.
 
 La nuance fondamentale à maîtriser dès le départ concerne la sortie : **`print()` affiche un texte pour l'humain dans la console, tandis que `return` renvoie une vraie valeur au programme** pour qu'elle puisse être stockée, comparée ou réutilisée dans un calcul suivant.
 

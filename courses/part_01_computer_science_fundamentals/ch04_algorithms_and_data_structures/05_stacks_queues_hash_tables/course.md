@@ -8,13 +8,13 @@
 
 ## 1. Intuition
 
-Trois situations du quotidien illustrent parfaitement ces trois structures incontournables :
+Une liste ou un tableau générique ne suffit pas toujours : selon l'ordre dans lequel les données doivent être ajoutées, retirées ou recherchées, trois structures spécialisées permettent d'obtenir des opérations en temps constant **$O(1)$** :
 
-- **La pile (*Stack*)** : une pile d'assiettes. Vous posez la nouvelle assiette au sommet et vous prenez toujours celle du sommet en premier (**LIFO** : *Last In, First Out* — dernier entré, premier sorti).
-- **La file (*Queue*)** : une file d'attente à la caisse. La première personne arrivée est la première servie (**FIFO** : *First In, First Out* — premier entré, premier sorti).
-- **La table de hachage (*Hash Table*)** : un vestiaire numéroté où une fonction rapide calcule directement le numéro du casier à partir de votre clé (ex. un mot ou un identifiant utilisateur), sans avoir à fouiller tous les casiers un par un.
+- **La pile (*Stack*)** : structure **LIFO** (*Last In, First Out* — dernier entré, premier sorti) où l'insertion et la suppression se font uniquement au sommet. Elle sert par exemple à gérer la pile d'appels de fonctions (*call stack*) ou le retour en arrière (*Undo*).
+- **La file (*Queue*)** : structure **FIFO** (*First In, First Out* — premier entré, premier sorti) où les éléments sont ajoutés à l'arrière et retirés à l'avant. Elle sert notamment à ordonnancer des requêtes d'inférence ou précharger des lots de données (*mini-batches*).
+- **La table de hachage (*Hash Table*)** : structure clé-valeur qui applique une fonction de hachage à une clé (mot, identifiant utilisateur) pour calculer directement son indice dans un tableau interne, évitant un parcours linéaire. Elle est utilisée pour les vocabulaires NLP, la déduplication et le comptage de fréquences.
 
-Ces trois structures sont au cœur de la quasi-totalité des systèmes logiciels et des pipelines de Machine Learning : appels de fonctions, files de requêtes d'inférence, encodage de vocabulaires NLP, déduplication et comptage de fréquences.
+Ces trois structures sont au cœur de la quasi-totalité des systèmes logiciels et des pipelines de Machine Learning.
 
 ---
 

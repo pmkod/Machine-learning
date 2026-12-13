@@ -11,9 +11,9 @@
 Un ordinateur est une machine extrêmement rapide, mais totalement dépourvue d'initiative : il ne comprend ni les sous-entendus ni le français courant. **Programmer**, c'est formuler la résolution d'un problème en une suite d'instructions précises, non ambiguës et exécutables par une machine.
 
 Pour bien démarrer, il est utile de distinguer trois réalités souvent confondues :
-- L'**algorithme** est la *recette* abstraite : la logique étape par étape pour résoudre un problème, indépendante de tout langage informatique.
-- Le **code source** est la *traduction* de cette recette dans un langage compréhensible par l'humain et régi par une syntaxe stricte (ici Python).
-- L'**interpréteur Python** est le *traducteur-exécutant* : le programme qui lit votre code source et fait exécuter les opérations correspondantes par le processeur.
+- L'**algorithme** est la procédure logique étape par étape permettant de résoudre un problème, indépendamment de tout langage informatique.
+- Le **code source** est l'implémentation de cet algorithme dans un langage de programmation régi par une syntaxe stricte (ici Python).
+- L'**interpréteur Python** est le programme qui analyse votre code source, le traduit en instructions intermédiaires (*bytecode*) et fait exécuter les opérations correspondantes par le processeur.
 
 En Machine Learning, cette distinction est fondamentale : un même algorithme (par exemple calculer une moyenne ou entraîner une régression linéaire) peut être écrit en Python, en C++ ou en Julia, mais Python s'est imposé comme le langage de référence grâce à sa lisibilité et à son écosystème scientifique.
 
@@ -167,7 +167,7 @@ Modèle retenu ?      : True
 - **Programmer**, c'est traduire la résolution d'un problème en une suite d'instructions exactes et sans ambiguïté.
 - Un **algorithme** est la logique abstraite (indépendante du langage) ; le **code source** est son implémentation dans un langage précis comme Python.
 - L'interpréteur **CPython** compile le code source en *bytecode*, puis l'exécute via la machine virtuelle Python (PVM).
-- Python est le langage dominant en Machine Learning car il combine **lisibilité** pour l'humain et **vitesse** grâce à des bibliothèques scientifiques écrites en C/C++/CUDA sous le capot.
+- Python est le langage dominant en Machine Learning car il combine **lisibilité** pour l'humain et **vitesse** grâce à des bibliothèques scientifiques dont les calculs intensifs sont implémentés en C/C++/CUDA.
 - L'absence d'erreur de syntaxe ne garantit jamais l'absence d'erreur logique : il faut toujours valider ses résultats.
 
 ---

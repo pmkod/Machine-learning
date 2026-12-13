@@ -53,7 +53,7 @@ def count_up_to(limit: int):
 # Compréhension de liste : alloue 1 million d'entiers en RAM immédiatement
 squares_list = [i * i for i in range(1_000_000)]
 
-# Expression génératrice : ne stocke que la recette (~200 octets)
+# Expression génératrice : ne stocke que l'état d'itération et la logique de calcul (~200 octets)
 squares_gen = (i * i for i in range(1_000_000))
 ```
 

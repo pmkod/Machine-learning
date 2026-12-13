@@ -12,7 +12,7 @@ Imaginez que vous exploriez un jeu de données de plusieurs centaines de mégaoc
 
 Un **notebook Jupyter** résout ce problème en découpant votre travail en **cellules indépendantes** qui partagent la même mémoire vive. Vous chargez les données une seule fois dans la cellule 1, puis vous itérez rapidement dans les cellules suivantes en visualisant immédiatement les tableaux, les graphiques et vos notes explicatives au même endroit.
 
-C'est un **cahier de laboratoire interactif** : excellent pour explorer, visualiser, prototyper et raconter une analyse, mais qui demande de la discipline dès qu'il s'agit de reproductibilité et de mise en production.
+C'est un **environnement d'exécution interactif** réunissant code, sorties visuelles et documentation Markdown : adapté à l'exploration, à la visualisation et au prototypage, mais qui demande de la discipline dès qu'il s'agit de reproductibilité et de mise en production.
 
 ---
 

@@ -14,7 +14,7 @@ Imaginez que vous travailliez sur deux projets Python sur la même machine :
 
 Si vous installez toutes vos bibliothèques globalement dans le Python du système, installer celles du Projet B va **écraser** celles du Projet A et casser son fonctionnement. Pire encore : certaines mises à jour peuvent casser des outils internes de votre système d'exploitation.
 
-Un **environnement virtuel** crée une « bulle » isolée pour chaque projet, avec sa propre liste de bibliothèques installées. Couplé à un fichier qui liste précisément les dépendances et leurs versions, il élimine le célèbre problème du *« ça marche sur ma machine »* et garantit la **reproductibilité** de vos expériences ML.
+Un **environnement virtuel** crée un espace d'exécution isolé pour chaque projet, avec son propre répertoire de bibliothèques installées. Couplé à un fichier qui liste précisément les dépendances et leurs versions, il élimine le célèbre problème du *« ça marche sur ma machine »* et garantit la **reproductibilité** de vos expériences ML.
 
 ---
 

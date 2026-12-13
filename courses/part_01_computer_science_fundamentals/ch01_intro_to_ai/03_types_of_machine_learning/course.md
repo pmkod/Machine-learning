@@ -10,8 +10,8 @@
 
 Tous les problèmes de Machine Learning ne se ressemblent pas, car **le type de retour (signal d'apprentissage)** dont on dispose change complètement selon la situation :
 
-- Parfois, on dispose d'un « corrigé » pour chaque exemple (ex. : des milliers d'e-mails déjà étiquetés *spam* ou *non-spam*). Le modèle apprend comme un élève qui s'entraîne avec des annales corrigées : c'est l'**apprentissage supervisé**.
-- Parfois, on n'a aucun corrigé, mais on veut découvrir des groupes ou des structures cachées dans les données (ex. : regrouper des clients aux comportements similaires) : c'est l'**apprentissage non supervisé**.
+- Parfois, on dispose de la valeur cible attendue (étiquette ou *label*) pour chaque exemple d'entraînement (ex. : des milliers d'e-mails déjà étiquetés *spam* ou *non-spam*). Le modèle ajuste ses paramètres en mesurant l'écart entre ses prédictions et ces étiquettes connues : c'est l'**apprentissage supervisé**.
+- Parfois, on ne dispose d'aucune étiquette cible, mais on cherche à découvrir des groupes ou des structures statistiques dans les données (ex. : regrouper des clients aux comportements similaires) : c'est l'**apprentissage non supervisé**.
 - Parfois, un agent interagit avec un environnement et reçoit seulement une récompense ou une pénalité après coup (ex. : gagner ou perdre une partie, optimiser un bras robotique) : c'est l'**apprentissage par renforcement**.
 
 Identifier le bon type d'apprentissage est la première décision de modélisation d'un projet ML.

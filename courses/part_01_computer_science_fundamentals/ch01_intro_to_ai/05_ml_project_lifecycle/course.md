@@ -8,9 +8,9 @@
 
 ## 1. Intuition
 
-Construire un système de Machine Learning ne ressemble pas à une ligne droite où l'on « entraîne un modèle puis on passe à autre chose ». C'est une **boucle itérative continue**.
+Construire un système de Machine Learning n'est pas un processus linéaire où l'on entraîne un modèle une fois pour toutes : c'est une **boucle itérative continue**.
 
-Un modèle qui fonctionnait bien en janvier peut devenir mauvais en septembre parce que le comportement des utilisateurs change, que les prix évoluent ou qu'un capteur en amont a été recalibré. Le **cycle de vie d'un projet ML** structure toutes les étapes — depuis la formulation du problème métier jusqu'à la surveillance en production — afin d'éviter les erreurs coûteuses (résoudre le mauvais problème, évaluer de manière biaisée, déployer sans filet).
+Un modèle qui fonctionnait bien en janvier peut devenir mauvais en septembre parce que le comportement des utilisateurs change, que les prix évoluent ou qu'un capteur en amont a été recalibré. Le **cycle de vie d'un projet ML** structure toutes les étapes — depuis la formulation du problème métier jusqu'à la surveillance en production — afin d'éviter les erreurs coûteuses (résoudre le mauvais problème, évaluer de manière biaisée, déployer sans contrôle ni surveillance).
 
 ---
 

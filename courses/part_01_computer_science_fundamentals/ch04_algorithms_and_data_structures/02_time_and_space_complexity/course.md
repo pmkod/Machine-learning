@@ -11,7 +11,7 @@
 Supposons que vous deviez vérifier si un fichier de 100 000 identifiants clients contient des doublons avant d'entraîner un modèle de Machine Learning.
 
 - **Méthode 1** : prendre le premier identifiant et le comparer à tous les suivants, puis le deuxième à tous les suivants, etc. Vous n'utilisez quasiment aucune mémoire supplémentaire, mais vous faites des milliards de comparaisons.
-- **Méthode 2** : noter chaque identifiant déjà vu dans un carnet indexé (un `set` en Python). Pour chaque nouvel identifiant, une vérification instantanée suffit. C'est des milliers de fois plus rapide, mais vous devez garder en mémoire le carnet des identifiants déjà vus.
+- **Méthode 2** : enregistrer chaque identifiant déjà rencontré dans un ensemble basé sur une table de hachage (un `set` en Python). Pour chaque nouvel identifiant, le test d'appartenance s'effectue en temps moyen constant $O(1)$. C'est des milliers de fois plus rapide, mais vous devez conserver en mémoire vive (RAM) l'ensemble des identifiants déjà rencontrés.
 
 C'est tout l'enjeu de l'analyse de complexité : mesurer comment un algorithme consomme deux ressources critiques lorsque la taille des données $n$ augmente :
 1. Le **temps de calcul** (**complexité temporelle**).

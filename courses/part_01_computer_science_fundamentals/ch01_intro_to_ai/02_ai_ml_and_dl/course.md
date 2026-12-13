@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-Dans le langage courant et les médias, les termes **intelligence artificielle (IA)**, **Machine Learning (ML)** et **Deep Learning (DL)** sont souvent utilisés comme des synonymes. En ingénierie, ils désignent pourtant trois niveaux emboîtés, comme des poupées russes :
+Dans le langage courant et les médias, les termes **intelligence artificielle (IA)**, **Machine Learning (ML)** et **Deep Learning (DL)** sont souvent utilisés comme des synonymes. En ingénierie, ils désignent pourtant trois ensembles hiérarchiques inclus les uns dans les autres :
 
 ```text
 +---------------------------------------------------------------+
@@ -65,7 +65,7 @@ En **Deep Learning**, un réseau de neurones composé de nombreuses couches appr
 | **Type de données privilégié** | Connaissances structurées, logique formelle | Données **tabulaires** (CSV, SQL, métriques métier) | Données **non structurées** (images, texte, audio, vidéo) |
 | **Volume de données requis** | Aucun ou très faible | Faible à moyen (centaines à centaines de milliers de lignes) | Élevé (souvent des milliers à des milliards d'exemples, ou modèles pré-entraînés) |
 | **Coût de calcul** | Très faible (CPU standard) | Faible à modéré (CPU suffisant dans la majorité des cas) | Élevé (GPU / TPU souvent nécessaires à l'entraînement) |
-| **Interprétabilité** | Très élevée (règles explicites) | Moyenne à élevée (coefficients, arbres, importance de variables) | Faible (« boîte noire » relative, outils d'explicabilité nécessaires) |
+| **Interprétabilité** | Très élevée (règles explicites) | Moyenne à élevée (coefficients, arbres, importance de variables) | Faible (modèle peu interprétable / opaque, outils d'explicabilité nécessaires) |
 | **Exemples typiques** | Moteur de règles fiscales, calcul d'itinéraire | Scoring de crédit, prédiction de *churn*, détection de fraude | Vision par ordinateur, traduction automatique, LLM |
 
 ### Un fait essentiel en production

@@ -8,12 +8,12 @@
 
 ## 1. Intuition
 
-Imaginez deux manières d'organiser une rangée de dossiers numérotés :
+Pour stocker une séquence d'éléments en mémoire vive (RAM), il existe deux organisations fondamentales aux compromis opposés :
 
-- **Le tableau (*array*)** ressemble à des casiers numérotés **côte à côte** sur un même mur. Si vous voulez le casier n° 500, vous allez directement devant sans ouvrir les 499 premiers. En revanche, si vous voulez insérer un nouveau dossier tout au début, vous devez décaler tous les autres d'une case vers la droite.
-- **La liste chaînée (*linked list*)** ressemble à une **chasse au trésor** : chaque enveloppe contient une donnée **et** l'adresse de l'enveloppe suivante. Insérer une nouvelle enveloppe au tout début est instantané (il suffit de la faire pointer vers l'ancienne première). En revanche, pour atteindre la 500e enveloppe, vous êtes obligé de suivre les indices un par un depuis la première.
+- **Le tableau (*array*)** place tous les éléments dans un **bloc contigu** d'adresses mémoire. Pour lire l'élément d'indice `500`, le processeur calcule directement son adresse (`adresse_base + 500 * taille_element`) sans parcourir les 499 éléments précédents. En revanche, insérer un élément au début oblige à décaler tous les éléments suivants d'une position en mémoire.
+- **La liste chaînée (*linked list*)** alloue chaque élément dans un **nœud indépendant** placé n'importe où en mémoire, qui stocke la donnée **et** l'adresse mémoire (pointeur) du nœud suivant. Insérer un nœud en tête ne demande qu'une mise à jour de pointeur, sans déplacer les autres éléments. En revanche, atteindre l'élément d'indice `500` impose de suivre séquentiellement 500 pointeurs depuis la tête de liste.
 
-Ces deux structures représentent les deux manières fondamentales d'organiser une séquence en mémoire : **mémoire contiguë** (tableaux) vs **nœuds reliés par pointeurs** (listes chaînées).
+Ces deux structures illustrent le compromis central entre **accès direct en mémoire contiguë** (tableaux) et **insertions locales par redirection de pointeurs** (listes chaînées).
 
 ---
 

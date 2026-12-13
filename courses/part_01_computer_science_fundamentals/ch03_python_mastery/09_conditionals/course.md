@@ -10,7 +10,7 @@
 
 Jusqu'ici, nos programmes s'exécutaient de haut en bas, ligne après ligne, sans jamais dévier. Or, un programme utile — et encore plus un pipeline de Machine Learning — doit **prendre des décisions** selon les données reçues : *si un fichier est corrompu, l'ignorer ; si le score de confiance d'un modèle est élevé, valider automatiquement ; sinon, envoyer le cas à un humain*.
 
-Les structures conditionnelles (`if`, `elif`, `else`) sont les aiguillages d'un programme. Elles dirigent le flux d'exécution vers un **bloc de code** précis selon qu'une condition est vraie (`True`) ou fausse (`False`).
+Les structures conditionnelles (`if`, `elif`, `else`) assurent le branchement conditionnel d'un programme : elles dirigent le flux d'exécution vers un **bloc de code** précis selon qu'une condition est évaluée à `True` ou `False`.
 
 Particularité majeure de Python : là où des langages comme C, Java ou JavaScript utilisent des accolades `{ ... }` pour délimiter les blocs, **Python utilise l'indentation (les espaces en début de ligne)**. La mise en page n'est donc pas qu'esthétique : elle fait partie intégrante de la syntaxe du langage.
 

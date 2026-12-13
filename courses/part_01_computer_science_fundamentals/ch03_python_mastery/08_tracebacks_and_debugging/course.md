@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-Quand un programme Python échoue, il ne se contente pas de dire « Erreur ». Il affiche un **traceback** : un rapport d'enquête précis qui indique **quelle erreur s'est produite**, **à quelle ligne exacte**, et **par quel chemin d'appels** le programme y est arrivé.
+Quand un programme Python échoue, il ne se contente pas de dire « Erreur ». Il affiche un **traceback** : un rapport d'exécution détaillé qui indique **quelle erreur s'est produite**, **à quelle ligne exacte**, et **par quel chemin d'appels** le programme y est arrivé.
 
 L'erreur la plus courante chez les débutants est de paniquer face au bloc rouge et de modifier le code au hasard jusqu'à ce que ça « passe ». Un ingénieur fait exactement l'inverse : **il lit le traceback de bas en haut**, formule une hypothèse sur la cause racine, puis vérifie cette hypothèse avec des outils simples (`print`, `assert`, débogueur).
 
@@ -27,7 +27,7 @@ Traceback (most recent call last):                       <-- (3) Sens chronologi
   File ".../debugging_demo.py", line 36, in run_buggy_pipeline
     return compute_mean_buggy(raw_scores)                <-- Fonction intermédiaire
   File ".../debugging_demo.py", line 14, in compute_mean_buggy
-    total += val  # TypeError si val est un str !        <-- (2) Ligne exacte où l'exception a explosé
+    total += val  # TypeError si val est un str !        <-- (2) Ligne exacte où l'exception a été levée
     ^^^^^^^^^^^^                                             (Python 3.11+ souligne la sous-expression fautive)
 TypeError: unsupported operand type(s) for +=: 'float' and 'str'  <-- (1) COMMENCER ICI : type + message
 ```

@@ -10,7 +10,7 @@
 
 Imaginez que vous entraînez un modèle de Machine Learning pendant 50 époques et que vous voulez conserver l'historique du score de validation à chaque époque. Créer 50 variables séparées (`score_1`, `score_2`, ..., `score_50`) serait ingérable et empêcherait tout traitement automatique (calcul de la moyenne, recherche du maximum, tri).
 
-Une **liste** (`list`) en Python est un conteneur **ordonné** et **modifiable** qui regroupe une séquence d'éléments sous un seul nom de variable. Vous pouvez voir une liste comme une rangée de casiers numérotés à partir de `0` : on peut lire un casier par sa position, découper une tranche de casiers, ajouter un élément à la fin ou réorganiser le contenu.
+Une **liste** (`list`) en Python est une structure de données **ordonnée** et **modifiable** (*mutable*) qui regroupe une séquence d'éléments sous un seul nom de variable. Chaque élément est stocké à une position entière indexée à partir de `0` : on peut accéder directement à un élément par son indice, extraire une sous-séquence par *slicing*, ajouter un élément à la fin ou réorganiser les valeurs en mémoire.
 
 ---
 

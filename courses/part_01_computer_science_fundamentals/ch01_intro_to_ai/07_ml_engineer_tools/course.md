@@ -10,7 +10,7 @@
 
 Quand on découvre l'écosystème Machine Learning, la quantité d'outils peut sembler écrasante : Python, NumPy, pandas, scikit-learn, PyTorch, Docker, MLflow, FastAPI, Kubernetes, cloud…
 
-La clé pour ne pas se perdre est de comprendre que **chaque outil répond à une couche précise du cycle de vie ML**. On n'apprend pas tous les outils d'un coup : on maîtrise d'abord le socle fondamental (Python, Git, manipulation de données, ML classique), puis on ajoute les briques de Deep Learning et de mise en production au moment où le projet en a réellement besoin.
+La clé pour ne pas se perdre est de comprendre que **chaque outil répond à une couche précise du cycle de vie ML**. On n'apprend pas tous les outils d'un coup : on maîtrise d'abord le socle fondamental (Python, Git, manipulation de données, ML classique), puis on ajoute les outils de Deep Learning et de mise en production au moment où le projet en a réellement besoin.
 
 ---
 
@@ -148,7 +148,7 @@ Modifie [`exercises/env_diagnostics.py`](exercises/env_diagnostics.py) pour :
 
 ## 6. À retenir
 
-- La boîte à outils d'un ingénieur ML s'organise en **couches** : socle logiciel, données/calcul, modélisation, expérimentation et production/MLOps.
+- L'ensemble des outils d'un ingénieur ML s'organise en **couches** : socle logiciel, données/calcul, modélisation, expérimentation et production/MLOps.
 - **Python, Git, SQL, NumPy, pandas et scikit-learn** constituent le socle indispensable avant d'aborder le Deep Learning et le MLOps avancé.
 - L'**isolation des environnements** et la **reproductibilité** (graines aléatoires, versions figées) sont des réflexes non négociables dès le premier projet.
 - Les notebooks servent à **explorer** ; les modules `.py` testés et versionnés servent à **industrialiser**.

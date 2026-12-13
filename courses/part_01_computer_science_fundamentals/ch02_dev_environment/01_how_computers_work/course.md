@@ -8,14 +8,14 @@
 
 ## 1. Intuition
 
-Pour beaucoup de débutants, un ordinateur est une boîte noire magique dans laquelle on tape du code Python et qui affiche un résultat. En tant qu'ingénieur en Machine Learning, comprendre ce qui se passe **sous le capot** n'est pas un luxe académique : c'est ce qui explique pourquoi un entraînement prend 10 secondes ou 3 heures, pourquoi un script plante avec une erreur `MemoryError` (ou `CUDA Out of Memory`), ou pourquoi `0.1 + 0.2` ne vaut pas exactement `0.3`.
+Pour beaucoup de débutants, un ordinateur reste un système opaque dans lequel on tape du code Python qui affiche un résultat. En tant qu'ingénieur en Machine Learning, comprendre le fonctionnement réel du matériel (processeur, mémoire, stockage) n'est pas un luxe académique : c'est ce qui explique pourquoi un entraînement prend 10 secondes ou 3 heures, pourquoi un script plante avec une erreur `MemoryError` (ou `CUDA Out of Memory`), ou pourquoi `0.1 + 0.2` ne vaut pas exactement `0.3`.
 
-Imaginez un ordinateur comme un **atelier de cuisine très organisé** :
-- Le **processeur (CPU)** est le chef cuisinier : très rapide et polyvalent, il exécute une recette étape par étape.
-- Les **registres et caches** sont le plan de travail juste devant lui : minuscules, mais accessibles instantanément.
-- La **mémoire vive (RAM)** est le réfrigérateur de la cuisine : spacieux et assez rapide, mais vidé dès qu'on coupe le courant.
-- Le **stockage (SSD / HDD)** est le garde-manger au sous-sol : immense et persistant, mais beaucoup plus lent d'accès.
-- Le **GPU** (carte graphique) est une brigade de milliers de commis moins polyvalents que le chef, mais capables de couper des milliers de légumes **en même temps** (calcul massivement parallèle).
+Concrètement, l'exécution d'un programme repose sur la coordination de cinq composants matériels aux rôles distincts :
+- Le **processeur (CPU)** : doté de quelques cœurs rapides et polyvalents, il décode et exécute les instructions du programme étape par étape.
+- Les **registres et caches (L1/L2/L3)** : mémoires intégrées au CPU, de très faible capacité (quelques octets à quelques mégaoctets), mais accessibles en quelques nanosecondes pour alimenter directement les calculs en cours.
+- La **mémoire vive (RAM)** : mémoire de travail volatile (vidée à l'extinction de la machine) qui stocke les programmes actifs et les données chargées (tableaux NumPy, tenseurs, poids d'un modèle).
+- Le **stockage persistant (SSD / HDD)** : mémoire non volatile de grande capacité destinée à conserver les fichiers, datasets et checkpoints entre deux exécutions, avec une latence nettement supérieure à celle de la RAM.
+- Le **GPU** (carte graphique) : processeur spécialisé composé de milliers de cœurs plus simples, conçu pour exécuter la même opération arithmétique simultanément sur de grands tableaux de nombres (calcul massivement parallèle).
 
 ---
 

@@ -8,9 +8,9 @@
 
 ## 1. Intuition
 
-Sans système d'exploitation, votre script Python devrait lui-même parler directement aux secteurs physiques du SSD, négocier l'accès au processeur avec le navigateur web, piloter la carte réseau et allouer manuellement des adresses mémoire sans écraser les autres programmes.
+Sans système d'exploitation, votre script Python devrait lui-même adresser directement les secteurs physiques du SSD, gérer l'accès concurrent au processeur avec le navigateur web, piloter la carte réseau et allouer manuellement des adresses mémoire sans écraser les autres programmes.
 
-Le **système d'exploitation** (*Operating System*, **OS** — comme Linux, macOS ou Windows) est le **chef d'orchestre** situé entre le matériel et vos applications. Il fournit deux services essentiels :
+Le **système d'exploitation** (*Operating System*, **OS** — comme Linux, macOS ou Windows) est la **couche logicielle d'intermédiation** située entre le matériel et vos applications. Il fournit deux services essentiels :
 1. **L'abstraction** : au lieu de manipuler des cylindres de disque ou des adresses physiques, vous manipulez des concepts simples et uniformes (*fichiers*, *dossiers*, *processus*, *sockets*).
 2. **L'arbitrage et l'isolation** : il partage le CPU, la RAM et le disque entre des dizaines de programmes simultanés tout en empêchant un programme buggé de corrompre les autres.
 
@@ -50,7 +50,7 @@ Le **système d'exploitation** (*Operating System*, **OS** — comme Linux, macO
    - *Lien ML* : en Python, le **GIL** (*Global Interpreter Lock*, dans CPython standard) limite l'exécution simultanée de threads Python purs sur plusieurs cœurs CPU ; pour paralléliser du calcul CPU, on utilise souvent le **multiprocessing** (plusieurs processus) ou des bibliothèques natives C/C++ (NumPy, PyTorch) qui relâchent le GIL.
 
 2. **Mémoire virtuelle**
-   - L'OS donne à chaque processus l'illusion de posséder une grande mémoire privée et continue, qu'il traduit en coulisses vers la RAM physique (et parfois le disque via le *swap*).
+   - L'OS donne à chaque processus l'illusion de posséder une grande mémoire privée et continue, qu'il traduit de manière transparente vers la RAM physique (et parfois le disque via le *swap*).
    - Si un entraînement consomme toute la RAM disponible, le noyau Linux peut déclencher l'**OOM Killer** (*Out-Of-Memory Killer*) et tuer brutalement votre processus Python (`Killed`, code `137`).
 
 3. **Système de fichiers et permissions**

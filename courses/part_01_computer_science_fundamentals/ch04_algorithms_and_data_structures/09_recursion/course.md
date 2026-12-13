@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-Imagine des poupées russes imbriquées les unes dans les autres : pour connaître le nombre total de poupées, tu ouvres la poupée actuelle et tu ajoutes `1` au nombre de poupées contenues à l'intérieur. Tu continues jusqu'à tomber sur la plus petite poupée, qui ne s'ouvre pas (elle vaut `1`).
+Prenons un problème informatique courant : compter le nombre total de fichiers contenus dans un dossier qui contient lui-même des sous-dossiers, imbriqués sur une profondeur inconnue à l'avance. Pour résoudre ce problème, on compte les fichiers directement présents dans le dossier courant, puis on applique exactement la même fonction à chaque sous-dossier, jusqu'à atteindre un dossier qui ne contient plus aucun sous-dossier.
 
 En programmation, la **récursivité** consiste pour une fonction à **s'appeler elle-même sur un sous-problème strictement plus petit**, jusqu'à atteindre un cas trivial appelé **cas de base**. C'est la façon la plus naturelle d'exprimer des algorithmes sur des structures hiérarchiques : dossiers d'un disque, fichiers JSON/YAML imbriqués, arbres de décision, graphes de calcul ou algorithmes « diviser pour régner » (comme le tri fusion vu en `4.8`).
 

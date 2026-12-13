@@ -19,7 +19,7 @@ La **programmation orientée objet (POO)** résout ce problème en regroupant au
 1. Les **données** propres à une entité (ses **attributs**).
 2. Les **comportements** qui manipulent ces données (ses **méthodes**).
 
-Une **classe** est le plan de construction (le moule) ; un **objet** (ou **instance**) est un exemplaire concret fabriqué à partir de ce plan, avec son propre état indépendant en mémoire.
+Une **classe** définit un nouveau type en spécifiant la structure des données (attributs) et les opérations associées (méthodes) ; un **objet** (ou **instance**) est une occurrence concrète allouée en mémoire à partir de cette classe, avec son propre état indépendant.
 
 ---
 
@@ -27,13 +27,13 @@ Une **classe** est le plan de construction (le moule) ; un **objet** (ou **insta
 
 ### Vocabulaire fondamental de la POO en Python
 
-| Notion | Définition simple | Analogie | Exemple en ML (`scikit-learn` / PyTorch) |
-| :--- | :--- | :--- | :--- |
-| **Classe** (`class`) | Modèle abstrait décrivant la structure et le comportement d'un type d'objet. | Un plan d'architecte. | `StandardScaler`, `LinearRegression`, `nn.Linear` |
-| **Objet / Instance** | Exemplaire concret créé à partir d'une classe (`age_scaler = StandardScaler("age")`). | Une maison construite d'après le plan. | `scaler = StandardScaler()` |
-| **Attribut d'instance** | Variable stockée sur un objet précis (`self.mean_`). Indépendante d'une instance à l'autre. | La couleur des murs d'une maison donnée. | `model.coef_`, `scaler.mean_` |
-| **Attribut de classe** | Variable définie directement dans le corps de la classe, partagée par toutes les instances. | Une norme de construction commune à toutes les maisons. | `StandardScaler.DEFAULT_EPS` |
-| **Méthode** | Fonction définie à l'intérieur d'une classe et destinée à agir sur une instance. | Les actions possibles (ouvrir la porte, chauffer). | `scaler.fit(X)`, `model.predict(X)` |
+| Notion | Définition technique | Exemple en ML (`scikit-learn` / PyTorch) |
+| :--- | :--- | :--- |
+| **Classe** (`class`) | Définition d'un type spécifiant la structure (attributs) et le comportement (méthodes) de ses instances. | `StandardScaler`, `LinearRegression`, `nn.Linear` |
+| **Objet / Instance** | Occurrence concrète allouée en mémoire à partir d'une classe (`age_scaler = StandardScaler("age")`). | `scaler = StandardScaler()` |
+| **Attribut d'instance** | Variable stockée dans l'espace de noms d'un objet précis (`self.mean_`), indépendante d'une instance à l'autre. | `model.coef_`, `scaler.mean_` |
+| **Attribut de classe** | Variable définie directement dans le corps de la classe, partagée par toutes les instances. | `StandardScaler.DEFAULT_EPS` |
+| **Méthode** | Fonction définie à l'intérieur d'une classe et destinée à opérer sur une instance via `self`. | `scaler.fit(X)`, `model.predict(X)` |
 
 ### Le rôle de `__init__` et de `self`
 
@@ -203,7 +203,7 @@ Teste ensuite que `inverse_transform(age_scaler.transform([25.0, 35.0, 55.0]))` 
 ## 6. À retenir
 
 - La **POO** regroupe les données (**attributs**) et les opérations associées (**méthodes**) au sein d'une même entité cohérente.
-- Une **classe** est le plan ; chaque appel `MaClasse(...)` crée une **instance** indépendante en mémoire.
+- Une **classe** définit un type (ses attributs et ses méthodes) ; chaque appel `MaClasse(...)` alloue une **instance** indépendante en mémoire.
 - `__init__` initialise l'état de départ de l'instance et doit déclarer l'ensemble de ses attributs.
 - `self` représente l'instance courante sur laquelle une méthode est invoquée.
 - Les attributs **d'instance** appartiennent à un objet précis ; les attributs **de classe** sont partagés (à réserver aux constantes immuables).

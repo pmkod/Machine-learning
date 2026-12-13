@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-En Python, écrire `b = a` **ne crée pas une copie** de l'objet `a`. Imaginez qu'une variable n'est pas une boîte contenant une valeur, mais une **étiquette** collée sur un objet en mémoire. Quand vous faites `b = a`, vous collez simplement une deuxième étiquette sur le **même** objet.
+En Python, écrire `b = a` **ne crée pas une copie** de l'objet `a`. Une variable n'est pas un emplacement qui duplique une valeur, mais une **référence** (un nom dans un espace de noms) qui pointe vers l'adresse mémoire d'un objet. Lorsque vous exécutez `b = a`, les deux variables `a` et `b` référencent le **même** objet en mémoire (`id(a) == id(b)`).
 
 Si cet objet est **immuable** (comme un entier `int` ou une chaîne `str`), cela ne pose aucun souci : toute modification crée un nouvel objet ailleurs en mémoire. En revanche, si l'objet est **mutable** (comme une `list` ou un `dict`), modifier l'objet via `b` modifie aussi ce que voit `a`. En Machine Learning, ce mécanisme est responsable de bugs subtils redoutables : corrompre les données d'entraînement en pensant modifier une copie, ou contaminer une configuration d'expérience d'un essai à l'autre.
 

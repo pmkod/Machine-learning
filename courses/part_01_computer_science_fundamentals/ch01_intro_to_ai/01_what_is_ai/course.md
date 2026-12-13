@@ -8,7 +8,7 @@
 
 ## 1. Intuition
 
-Un programme informatique classique suit une recette exacte écrite par un humain : *« si l'utilisateur clique ici, ouvre cette fenêtre »*. Il exécute fidèlement des instructions, mais il ne prend pas de décisions face à des situations nouvelles ou ambiguës.
+Un programme informatique classique exécute une séquence d'instructions déterministes écrite par un humain : *« si l'utilisateur clique ici, ouvre cette fenêtre »*. Il exécute fidèlement des instructions, mais il ne prend pas de décisions face à des situations nouvelles ou ambiguës.
 
 L'**intelligence artificielle (IA)** consiste à concevoir des systèmes informatiques capables d'accomplir des tâches qui, lorsqu'elles sont réalisées par des humains, demandent habituellement de l'intelligence : percevoir un environnement, raisonner, planifier, prendre des décisions, comprendre le langage ou apprendre à partir d'expériences.
 
@@ -117,7 +117,7 @@ Température mesurée : 23.0 °C -> Action : REFROIDIR
 
 | Piège courant | Pourquoi c'est un problème | Bon réflexe d'ingénieur |
 | :--- | :--- | :--- |
-| **Confondre IA et Machine Learning** | On oublie que des règles simples, des heuristiques ou des algorithmes de recherche font partie de la boîte à outils. | Commencer par vérifier si un problème nécessite vraiment de l'apprentissage ou si une règle déterministe suffit. |
+| **Confondre IA et Machine Learning** | On oublie que des règles simples, des heuristiques ou des algorithmes de recherche font partie de l'ensemble d'outils disponibles. | Commencer par vérifier si un problème nécessite vraiment de l'apprentissage ou si une règle déterministe suffit. |
 | **Anthropomorphisme** | Prêter des intentions, une conscience ou une « compréhension humaine » à un modèle mène à surestimer sa fiabilité. | Considérer un système d'IA comme un outil mathématique et logiciel avec des limites mesurables. |
 | **Mettre de l'IA partout (sur-ingénierie)** | Un système d'IA coûte plus cher à développer, évaluer et maintenir qu'un code classique, et introduit de l'incertitude. | Utiliser la solution la plus simple qui répond au besoin métier (*KISS* / baselines simples d'abord). |
 

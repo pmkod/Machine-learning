@@ -10,7 +10,7 @@
 
 Sans système de gestion de versions, tout projet finit par ressembler à `train_v1.py`, `train_v2_final.py`, `train_v2_final_OK.py`. Quand un modèle qui obtenait 91 % de précision tombe soudain à 78 %, il devient impossible de savoir exactement quelle ligne de code a causé la régression, ni de revenir proprement en arrière. À plusieurs développeurs sur les mêmes fichiers, c'est encore pire : on s'écrase mutuellement son travail.
 
-**Git** résout ce problème en agissant comme une **machine à remonter le temps** pour votre code : il enregistre des instantanés (*commits*) datés, commentés et reliés entre eux, directement sur votre machine. **GitHub** (tout comme GitLab ou Bitbucket) est une **plateforme collaborative en ligne** construite autour de Git pour héberger vos dépôts, relire le code en équipe (*Pull Requests*) et automatiser les tests (*CI/CD*).
+**Git** résout ce problème en gérant un **historique complet et navigable** de votre code : il enregistre des instantanés (*commits*) datés, commentés et reliés entre eux, directement sur votre machine, ce qui permet de comparer deux versions, d'identifier précisément l'origine d'une régression et de revenir à n'importe quel état antérieur. **GitHub** (tout comme GitLab ou Bitbucket) est une **plateforme collaborative en ligne** construite autour de Git pour héberger vos dépôts, relire le code en équipe (*Pull Requests*) et automatiser les tests (*CI/CD*).
 
 ---
 
@@ -70,7 +70,7 @@ Git est conçu pour le **code source (fichiers texte)**, pas pour les gros fichi
 
 ## 3. Pratique / Code
 
-Pour démystifier ce que fait réellement Git sous le capot (zone de staging, empreinte cryptographique immuable, pointeurs de branches et `HEAD`), le script [`exercises/git_workflow_simulator.py`](exercises/git_workflow_simulator.py) implémente un mini-dépôt Git en mémoire.
+Pour comprendre concrètement le fonctionnement interne de Git (zone de staging, empreinte cryptographique immuable, pointeurs de branches et `HEAD`), le script [`exercises/git_workflow_simulator.py`](exercises/git_workflow_simulator.py) implémente un mini-dépôt Git en mémoire.
 
 ```python
 import hashlib
